@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Foods Carnival – Fast Food & Refreshment Point</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#" class="logo">
+      <img src="favicon.svg" alt="Logo" class="logo-img"/>
+      <span class="logo-text">Foods <span class="accent">Carnival</span></span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#deals">Deals</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#cart" class="cart-btn" id="cartNavBtn"><i class="fas fa-shopping-bag"></i> <span id="cartCount">0</span></a></li>
+    </ul>
+    <button class="hamburger" id="hamburger"><i class="fas fa-bars"></i></button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <p class="hero-tag"><i class="fas fa-fire"></i> Wahcantt's #1 Fast Food</p>
+    <h1 class="hero-title">Taste the <span class="flame-text">Carnival</span></h1>
+    <p class="hero-sub">Burgers • Pizza • Shawarma • Wings & More — Fresh, Fast & Flavorful</p>
+    <div class="hero-btns">
+      <a href="#menu" class="btn-primary"><i class="fas fa-utensils"></i> Order Now</a>
+      <a href="#deals" class="btn-outline"><i class="fas fa-tag"></i> View Deals</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num">500+</span><span>Happy Customers</span></div>
+      <div class="stat"><span class="stat-num">50+</span><span>Menu Items</span></div>
+      <div class="stat"><span class="stat-num">14+</span><span>Combo Deals</span></div>
+    </div>
+  </div>
+  <div class="hero-img-wrap">
+    <div class="hero-food-circle">
+      <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500&q=80" alt="Burger" class="hero-food"/>
+    </div>
+  </div>
+  <div class="scroll-hint"><i class="fas fa-chevron-down"></i></div>
+</section>
+
+<!-- CATEGORIES -->
+<section class="categories" id="menu">
+  <div class="container">
+    <div class="section-head">
+      <p class="section-tag">Explore</p>
+      <h2>Our <span class="accent">Menu</span></h2>
+    </div>
+    <div class="cat-tabs" id="catTabs">
+      <button class="cat-tab active" data-cat="all"><i class="fas fa-th"></i> All</button>
+      <button class="cat-tab" data-cat="burgers"><i class="fas fa-hamburger"></i> Burgers</button>
+      <button class="cat-tab" data-cat="pizza"><i class="fas fa-pizza-slice"></i> Pizza</button>
+      <button class="cat-tab" data-cat="shawarma"><i class="fas fa-bread-slice"></i> Shawarma</button>
+      <button class="cat-tab" data-cat="wings"><i class="fas fa-drumstick-bite"></i> Wings</button>
+      <button class="cat-tab" data-cat="fries"><i class="fas fa-fire"></i> Fries</button>
+      <button class="cat-tab" data-cat="wraps"><i class="fas fa-wrap"></i> Wraps</button>
+      <button class="cat-tab" data-cat="pasta"><i class="fas fa-leaf"></i> Pasta</button>
+      <button class="cat-tab" data-cat="sandwich"><i class="fas fa-sandwich"></i> Sandwich</button>
+      <button class="cat-tab" data-cat="paratha"><i class="fas fa-circle"></i> Paratha Roll</button>
+      <button class="cat-tab" data-cat="drinks"><i class="fas fa-glass-martini-alt"></i> Drinks</button>
+      <button class="cat-tab" data-cat="chaat"><i class="fas fa-bowl-food"></i> Chaat</button>
+    </div>
+    <div class="menu-grid" id="menuGrid"></div>
+  </div>
+</section>
+
+<!-- DEALS -->
+<section class="deals-section" id="deals">
+  <div class="container">
+    <div class="section-head light">
+      <p class="section-tag">Save More</p>
+      <h2>Hot <span class="accent">Deals</span></h2>
+    </div>
+    <div class="deals-grid" id="dealsGrid"></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about-section" id="about">
+  <div class="container about-inner">
+    <div class="about-img-wrap">
+      <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=600&q=80" alt="Restaurant" class="about-img"/>
+      <div class="about-badge"><i class="fas fa-award"></i> Best in Wahcantt</div>
+    </div>
+    <div class="about-text">
+      <p class="section-tag">Our Story</p>
+      <h2>About <span class="accent">Foods Carnival</span></h2>
+      <p>We are Wahcantt's favourite fast food destination. Located near <strong>Jamia Masjid Ahle Hadees, Laiq Ali Chowk, Wahcantt</strong>, we serve fresh, flavourful food made with the finest ingredients.</p>
+      <p>From crispy Zinger Burgers to loaded Pizzas, sizzling Shawarmas to creamy Milkshakes — every bite is a carnival of flavour!</p>
+      <div class="about-features">
+        <div class="feat"><i class="fas fa-check-circle"></i> Fresh ingredients daily</div>
+        <div class="feat"><i class="fas fa-check-circle"></i> Quick delivery</div>
+        <div class="feat"><i class="fas fa-check-circle"></i> Halal certified</div>
+        <div class="feat"><i class="fas fa-check-circle"></i> Family friendly</div>
+      </div>
+      <a href="#menu" class="btn-primary">Order Now</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+  <div class="container">
+    <div class="section-head">
+      <p class="section-tag">Find Us</p>
+      <h2>Visit <span class="accent">Us</span></h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <i class="fas fa-map-marker-alt"></i>
+        <h3>Address</h3>
+        <p>Near Jamia Masjid Ahle Hadees,<br>Laiq Ali Chowk, Wahcantt</p>
+      </div>
+      <div class="contact-card">
+        <i class="fab fa-whatsapp"></i>
+        <h3>WhatsApp Orders</h3>
+        <p><a href="https://wa.me/923164640160">+92 316 4640160</a></p>
+      </div>
+      <div class="contact-card">
+        <i class="fas fa-clock"></i>
+        <h3>Hours</h3>
+        <p>12:00 PM – 12:00 AM<br>Open 7 Days a Week</p>
+      </div>
+    </div>
+    <div class="map-wrap">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3318.0!2d73.6!3d32.5!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zSmFtaWEgTWFzamkgQWhsZSBIYWRlZXMgTGFpcSBBbGkgQ2hvd2sgV2FoY2FudHQ!5e0!3m2!1sen!2s!4v1234567890"
+        width="100%" height="320" style="border:0; border-radius:16px;" allowfullscreen="" loading="lazy">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- CART SIDEBAR -->
+<div class="cart-overlay" id="cartOverlay"></div>
+<div class="cart-sidebar" id="cartSidebar">
+  <div class="cart-header">
+    <h2><i class="fas fa-shopping-bag"></i> Your Order</h2>
+    <button class="cart-close" id="cartClose"><i class="fas fa-times"></i></button>
+  </div>
+  <div class="cart-items" id="cartItems">
+    <div class="cart-empty"><i class="fas fa-shopping-bag"></i><p>Your cart is empty</p></div>
+  </div>
+  <div class="cart-footer" id="cartFooter" style="display:none">
+    <div class="cart-row"><span>Subtotal</span><span id="cartSubtotal">Rs. 0</span></div>
+    <div class="cart-row"><span>Delivery</span><span>Rs. 250</span></div>
+    <div class="cart-row total"><span>Total</span><span id="cartTotal">Rs. 250</span></div>
+    <button class="btn-primary full" id="checkoutBtn"><i class="fab fa-whatsapp"></i> Place Order via WhatsApp</button>
+  </div>
+</div>
+
+<!-- ORDER MODAL -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal" id="orderModal">
+    <button class="modal-close" id="modalClose"><i class="fas fa-times"></i></button>
+    <h2>Complete Your Order</h2>
+    <p class="modal-sub">We'll send your order details to WhatsApp</p>
+    <div class="form-group">
+      <label><i class="fas fa-user"></i> Your Name</label>
+      <input type="text" id="custName" placeholder="Enter your name"/>
+    </div>
+    <div class="form-group">
+      <label><i class="fas fa-phone"></i> Phone Number</label>
+      <input type="tel" id="custPhone" placeholder="+92 300 0000000"/>
+    </div>
+    <div class="form-group">
+      <label><i class="fas fa-map-marker-alt"></i> Delivery Address</label>
+      <textarea id="custAddress" placeholder="Enter your full address..." rows="3"></textarea>
+    </div>
+    <div class="location-row">
+      <button class="btn-outline small" id="getLocationBtn"><i class="fas fa-crosshairs"></i> Use My Location</button>
+      <span id="locationStatus" class="loc-status"></span>
+    </div>
+    <button class="btn-primary full" id="sendWhatsApp"><i class="fab fa-whatsapp"></i> Send Order on WhatsApp</button>
+  </div>
+</div>
+
+<!-- FLOATING CART -->
+<button class="float-cart" id="floatCart">
+  <i class="fas fa-shopping-bag"></i>
+  <span id="floatCount">0</span>
+</button>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <img src="favicon.svg" alt="Logo" class="footer-logo"/>
+      <h3>Foods Carnival</h3>
+      <p>Fast Food & Refreshment Point<br>Wahcantt, Pakistan</p>
+    </div>
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <a href="#menu">Menu</a>
+      <a href="#deals">Deals</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="footer-contact">
+      <h4>Contact</h4>
+      <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/923164640160">+92 316 4640160</a></p>
+      <p><i class="fas fa-map-marker-alt"></i> Near Jamia Masjid Ahle Hadees,<br>&nbsp;&nbsp;&nbsp;Laiq Ali Chowk, Wahcantt</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Foods Carnival. All rights reserved. Made with <i class="fas fa-heart"></i> in Wahcantt</p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

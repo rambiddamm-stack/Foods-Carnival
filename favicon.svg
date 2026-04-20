@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bgGrad" cx="50%" cy="42%" r="58%">
+      <stop offset="0%" stop-color="#1e0a00"/>
+      <stop offset="55%" stop-color="#130600"/>
+      <stop offset="100%" stop-color="#080200"/>
+    </radialGradient>
+    <linearGradient id="goldShimmer" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#f5c518"/>
+      <stop offset="18%"  stop-color="#ffe066"/>
+      <stop offset="35%"  stop-color="#c8860a"/>
+      <stop offset="52%"  stop-color="#ffd700"/>
+      <stop offset="70%"  stop-color="#ffec6e"/>
+      <stop offset="85%"  stop-color="#b8860b"/>
+      <stop offset="100%" stop-color="#f5c518"/>
+    </linearGradient>
+    <linearGradient id="flameA" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%"   stop-color="#c0000a"/>
+      <stop offset="28%"  stop-color="#e8171e"/>
+      <stop offset="58%"  stop-color="#ff5722"/>
+      <stop offset="82%"  stop-color="#ff8c00"/>
+      <stop offset="100%" stop-color="#ffd700"/>
+    </linearGradient>
+    <linearGradient id="flameB" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%"   stop-color="#e8171e"/>
+      <stop offset="55%"  stop-color="#ff7043"/>
+      <stop offset="100%" stop-color="#fff176"/>
+    </linearGradient>
+    <radialGradient id="bunT" cx="42%" cy="30%" r="65%">
+      <stop offset="0%"   stop-color="#f5a623"/>
+      <stop offset="45%"  stop-color="#c87010"/>
+      <stop offset="100%" stop-color="#7a3800"/>
+    </radialGradient>
+    <radialGradient id="bunB" cx="42%" cy="28%" r="68%">
+      <stop offset="0%"   stop-color="#df8c18"/>
+      <stop offset="100%" stop-color="#6b3000"/>
+    </radialGradient>
+    <linearGradient id="patty" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#5a2c0e"/>
+      <stop offset="50%"  stop-color="#3c1a06"/>
+      <stop offset="100%" stop-color="#281005"/>
+    </linearGradient>
+    <linearGradient id="cheese" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"   stop-color="#ffcc00"/>
+      <stop offset="100%" stop-color="#ff9900"/>
+    </linearGradient>
+    <filter id="glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#000" flood-opacity="0.55"/>
+    </filter>
+    <filter id="goldGlow" x="-8%" y="-20%" width="116%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- BACKGROUND -->
+  <circle cx="256" cy="256" r="252" fill="url(#bgGrad)"/>
+
+  <!-- OUTER PREMIUM RING -->
+  <circle cx="256" cy="256" r="248" fill="none" stroke="url(#goldShimmer)" stroke-width="9"/>
+  <circle cx="256" cy="256" r="238" fill="none" stroke="url(#goldShimmer)" stroke-width="1.5" opacity="0.5"/>
+  <circle cx="256" cy="256" r="228" fill="none" stroke="url(#goldShimmer)" stroke-width="0.8" opacity="0.25"/>
+
+  <!-- GOLD DIAMOND MARKS -->
+  <g fill="url(#goldShimmer)">
+    <polygon points="256,4  259,13  256,22  253,13" opacity="0.95"/>
+    <polygon points="256,490  259,499  256,508  253,499" opacity="0.95"/>
+    <polygon points="4,256  13,259  22,256  13,253" opacity="0.95"/>
+    <polygon points="490,256  499,259  508,256  499,253" opacity="0.95"/>
+    <circle cx="79"  cy="79"  r="4.5" opacity="0.75"/>
+    <circle cx="433" cy="79"  r="4.5" opacity="0.75"/>
+    <circle cx="79"  cy="433" r="4.5" opacity="0.75"/>
+    <circle cx="433" cy="433" r="4.5" opacity="0.75"/>
+  </g>
+
+  <!-- FLAMES -->
+  <g filter="url(#glow)" opacity="0.92">
+    <path d="M140 345 C128 312 133 283 150 260 C144 278 157 288 155 272 C163 250 174 242 170 222 C179 242 170 258 177 270 C182 252 188 240 185 220 C197 243 192 262 196 275 C200 258 206 245 201 229 C214 251 211 270 209 284 C216 266 222 252 217 235 C230 262 223 283 219 300 C227 285 233 272 229 255 C240 276 233 297 231 313 C237 300 242 288 238 274 C246 292 240 314 236 332 L140 345Z" fill="url(#flameA)"/>
+    <path d="M168 339 C160 317 163 299 173 282 C168 293 177 299 176 288 C182 274 189 268 187 255 C194 268 187 278 192 285 C196 273 200 265 198 254 C207 269 205 282 204 291 L168 339Z" fill="url(#flameB)" opacity="0.85"/>
+  </g>
+  <g filter="url(#glow)" opacity="0.92">
+    <path d="M372 345 C384 312 379 283 362 260 C368 278 355 288 357 272 C349 250 338 242 342 222 C333 242 342 258 335 270 C330 252 324 240 327 220 C315 243 320 262 316 275 C312 258 306 245 311 229 C298 251 301 270 303 284 C296 266 290 252 295 235 C282 262 289 283 293 300 C285 285 279 272 283 255 C272 276 279 297 281 313 C275 300 270 288 274 274 C266 292 272 314 276 332 L372 345Z" fill="url(#flameA)"/>
+    <path d="M344 339 C352 317 349 299 339 282 C344 293 335 299 336 288 C330 274 323 268 325 255 C318 268 325 278 320 285 C316 273 312 265 314 254 C305 269 307 282 308 291 L344 339Z" fill="url(#flameB)" opacity="0.85"/>
+  </g>
+
+  <!-- BURGER -->
+  <g filter="url(#shadow)">
+    <ellipse cx="256" cy="206" rx="128" ry="78" fill="url(#bunT)"/>
+    <ellipse cx="218" cy="176" rx="10" ry="4.5" fill="#b86000" transform="rotate(-22,218,176)"/>
+    <ellipse cx="256" cy="162" rx="10" ry="4.5" fill="#b86000" transform="rotate(4,256,162)"/>
+    <ellipse cx="294" cy="174" rx="10" ry="4.5" fill="#b86000" transform="rotate(18,294,174)"/>
+    <ellipse cx="235" cy="194" rx="8"  ry="3.5" fill="#b86000" transform="rotate(-10,235,194)"/>
+    <ellipse cx="277" cy="192" rx="8"  ry="3.5" fill="#b86000" transform="rotate(12,277,192)"/>
+    <ellipse cx="218" cy="174" rx="4" ry="1.8" fill="#e88820" transform="rotate(-22,218,174)" opacity="0.6"/>
+    <ellipse cx="256" cy="160" rx="4" ry="1.8" fill="#e88820" transform="rotate(4,256,160)"  opacity="0.6"/>
+    <ellipse cx="294" cy="172" rx="4" ry="1.8" fill="#e88820" transform="rotate(18,294,172)" opacity="0.6"/>
+    <ellipse cx="218" cy="188" rx="58" ry="20" fill="#ffaa40" opacity="0.13"/>
+    <path d="M116 274 Q138 261 160 269 Q181 257 203 265 Q224 252 246 261 Q268 249 290 258 Q312 247 334 255 Q356 245 377 254 Q392 248 396 262 L396 275 Q380 268 357 278 Q336 271 314 281 Q292 273 270 283 Q248 276 226 286 Q204 279 182 289 Q160 282 138 291 Q118 284 116 274Z" fill="#3d9e40"/>
+    <path d="M116 274 Q138 261 160 269 Q181 257 203 265 Q224 252 246 261 Q268 249 290 258 Q312 247 334 255 Q356 245 377 254 Q392 248 396 262 L396 267 Q380 263 357 271 Q336 266 314 275 Q292 268 270 277 Q248 270 226 279 Q204 272 182 282 Q160 276 138 283 Q118 278 116 274Z" fill="#5cbf60" opacity="0.6"/>
+    <ellipse cx="198" cy="287" rx="27" ry="9.5" fill="#d32f2f" opacity="0.92"/>
+    <ellipse cx="256" cy="287" rx="27" ry="9.5" fill="#d32f2f" opacity="0.92"/>
+    <ellipse cx="314" cy="287" rx="27" ry="9.5" fill="#d32f2f" opacity="0.92"/>
+    <ellipse cx="198" cy="287" rx="18" ry="6.5" fill="#ffcdd2" opacity="0.38"/>
+    <ellipse cx="256" cy="287" rx="18" ry="6.5" fill="#ffcdd2" opacity="0.38"/>
+    <ellipse cx="314" cy="287" rx="18" ry="6.5" fill="#ffcdd2" opacity="0.38"/>
+    <path d="M118 300 L394 300 L402 315 L116 315 Z" fill="url(#cheese)" opacity="0.96"/>
+    <path d="M138 315 Q134 327 141 331 Q147 335 143 315Z" fill="#ffcc00"/>
+    <path d="M374 315 Q378 327 371 331 Q365 335 369 315Z" fill="#ff9900"/>
+    <rect x="113" y="315" width="286" height="43" rx="14" fill="url(#patty)"/>
+    <line x1="148" y1="318" x2="163" y2="354" stroke="#200e04" stroke-width="5.5" stroke-linecap="round" opacity="0.65"/>
+    <line x1="183" y1="318" x2="198" y2="354" stroke="#200e04" stroke-width="5.5" stroke-linecap="round" opacity="0.65"/>
+    <line x1="218" y1="318" x2="233" y2="354" stroke="#200e04" stroke-width="5.5" stroke-linecap="round" opacity="0.65"/>
+    <line x1="253" y1="318" x2="268" y2="354" stroke="#200e04" stroke-width="5.5" stroke-linecap="round" opacity="0.65"/>
+    <line x1="288" y1="318" x2="303" y2="354" stroke="#200e04" stroke-width="5.5" stroke-linecap="round" opacity="0.65"/>
+    <line x1="323" y1="318" x2="338" y2="354" stroke="#200e04" stroke-width="5.5" stroke-linecap="round" opacity="0.65"/>
+    <rect x="113" y="315" width="286" height="9" rx="14" fill="#7a4010" opacity="0.4"/>
+    <ellipse cx="256" cy="368" rx="135" ry="29" fill="url(#bunB)"/>
+    <ellipse cx="228" cy="357" rx="62" ry="9" fill="#e08820" opacity="0.12"/>
+  </g>
+
+  <!-- TEXT -->
+  <line x1="108" y1="412" x2="404" y2="412" stroke="url(#goldShimmer)" stroke-width="1.2" opacity="0.6"/>
+  <text x="256" y="450" font-family="Georgia, 'Times New Roman', serif" font-size="56" font-weight="900" fill="url(#goldShimmer)" text-anchor="middle" letter-spacing="7" filter="url(#goldGlow)">FOODS</text>
+  <text x="256" y="489" font-family="Georgia, 'Times New Roman', serif" font-size="33" font-weight="700" fill="#ff6b1a" text-anchor="middle" letter-spacing="5" filter="url(#shadow)">CARNIVAL</text>
+  <line x1="130" y1="498" x2="382" y2="498" stroke="url(#goldShimmer)" stroke-width="1" opacity="0.45"/>
+
+  <!-- CROWN STAR -->
+  <polygon points="256,96  261,112  278,112  264,122  270,138  256,128  242,138  248,122  234,112  251,112" fill="url(#goldShimmer)" filter="url(#glow)"/>
+
+  <!-- INNER GLOW RING -->
+  <ellipse cx="256" cy="288" rx="148" ry="102" fill="none" stroke="#ff6b1a" stroke-width="2.5" opacity="0.10"/>
+</svg>
